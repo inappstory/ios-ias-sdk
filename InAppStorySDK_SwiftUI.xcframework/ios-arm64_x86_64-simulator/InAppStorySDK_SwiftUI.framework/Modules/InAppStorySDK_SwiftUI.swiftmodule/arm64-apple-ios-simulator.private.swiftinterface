@@ -530,6 +530,7 @@ public enum IASEvent {
     case bannersLoaded(placeID: Swift.String? = nil)
     case preloaded(placeID: Swift.String, banners: Swift.Array<InAppStorySDK_SwiftUI.IASBannerData>)
     case show(bannerData: InAppStorySDK_SwiftUI.IASBannerData)
+    case hide(bannerData: InAppStorySDK_SwiftUI.IASBannerData)
     case clickOnButton(bannerData: InAppStorySDK_SwiftUI.IASBannerData, link: Swift.String)
     case widgetEvent(bannerData: InAppStorySDK_SwiftUI.IASBannerData, name: Swift.String, data: Swift.Dictionary<Swift.String, Any>?)
   }

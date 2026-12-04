@@ -20755,6 +20755,66 @@
               },
               {
                 "kind": "Var",
+                "name": "hide",
+                "printedName": "hide",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(InAppStorySDK_SwiftUI.IASEvent.IASBanner.Type) -> (InAppStorySDK_SwiftUI.IASBannerData) -> InAppStorySDK_SwiftUI.IASEvent.IASBanner",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(InAppStorySDK_SwiftUI.IASBannerData) -> InAppStorySDK_SwiftUI.IASEvent.IASBanner",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "IASBanner",
+                            "printedName": "InAppStorySDK_SwiftUI.IASEvent.IASBanner",
+                            "usr": "s:21InAppStorySDK_SwiftUI8IASEventO9IASBannerO"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Tuple",
+                            "printedName": "(bannerData: InAppStorySDK_SwiftUI.IASBannerData)",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "IASBannerData",
+                                "printedName": "InAppStorySDK_SwiftUI.IASBannerData",
+                                "usr": "s:21InAppStorySDK_SwiftUI13IASBannerDataV"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "InAppStorySDK_SwiftUI.IASEvent.IASBanner.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "IASBanner",
+                            "printedName": "InAppStorySDK_SwiftUI.IASEvent.IASBanner",
+                            "usr": "s:21InAppStorySDK_SwiftUI8IASEventO9IASBannerO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:21InAppStorySDK_SwiftUI8IASEventO9IASBannerO4hideyAeA0H4DataV_tcAEmF",
+                "mangledName": "$s21InAppStorySDK_SwiftUI8IASEventO9IASBannerO4hideyAeA0H4DataV_tcAEmF",
+                "moduleName": "InAppStorySDK_SwiftUI",
+                "declAttributes": [
+                  "RawDocComment"
+                ]
+              },
+              {
+                "kind": "Var",
                 "name": "clickOnButton",
                 "printedName": "clickOnButton",
                 "children": [
@@ -96783,112 +96843,112 @@
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Model\/IAMessage.swift",
       "kind": "Dictionary",
-      "offset": 5686,
+      "offset": 5721,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Model\/IAMessage.swift",
       "kind": "IntegerLiteral",
-      "offset": 5872,
+      "offset": 5907,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Model\/IAMessage.swift",
       "kind": "IntegerLiteral",
-      "offset": 6043,
+      "offset": 6078,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Model\/IAMessage.swift",
       "kind": "BooleanLiteral",
-      "offset": 6084,
+      "offset": 6119,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Model\/IAMessage.swift",
       "kind": "StringLiteral",
-      "offset": 7471,
+      "offset": 7506,
       "length": 4,
       "value": "\"id\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Model\/IAMessage.swift",
       "kind": "StringLiteral",
-      "offset": 7506,
+      "offset": 7562,
       "length": 15,
       "value": "\"campaign_name\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Model\/IAMessage.swift",
       "kind": "StringLiteral",
-      "offset": 7552,
+      "offset": 7608,
       "length": 17,
       "value": "\"has_placeholder\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Model\/IAMessage.swift",
       "kind": "StringLiteral",
-      "offset": 7600,
+      "offset": 7656,
       "length": 17,
       "value": "\"frequency_limit\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Model\/IAMessage.swift",
       "kind": "StringLiteral",
-      "offset": 7648,
+      "offset": 7704,
       "length": 6,
       "value": "\"type\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Model\/IAMessage.swift",
       "kind": "StringLiteral",
-      "offset": 7706,
+      "offset": 7762,
       "length": 27,
       "value": "\"layout_template_variables\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Model\/IAMessage.swift",
       "kind": "StringLiteral",
-      "offset": 7766,
+      "offset": 7822,
       "length": 19,
       "value": "\"custom_attributes\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Model\/IAMessage.swift",
       "kind": "StringLiteral",
-      "offset": 7854,
+      "offset": 7910,
       "length": 12,
       "value": "\"display_to\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Model\/IAMessage.swift",
       "kind": "StringLiteral",
-      "offset": 7897,
+      "offset": 7953,
       "length": 14,
       "value": "\"display_from\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Model\/IAMessage.swift",
       "kind": "StringLiteral",
-      "offset": 7984,
+      "offset": 8040,
       "length": 15,
       "value": "\"disable_close\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Model\/IAMessage.swift",
       "kind": "StringLiteral",
-      "offset": 8039,
+      "offset": 8095,
       "length": 12,
       "value": "\"updated_at\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Model\/IAMessage.swift",
       "kind": "StringLiteral",
-      "offset": 8091,
+      "offset": 8147,
       "length": 11,
       "value": "\"has_limit\""
     },
@@ -97224,42 +97284,56 @@
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Download\/IASBannersManager.swift",
       "kind": "StringLiteral",
-      "offset": 449,
+      "offset": 286,
+      "length": 19,
+      "value": "\"IASBannerDidClose\""
+    },
+    {
+      "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Download\/IASBannersManager.swift",
+      "kind": "StringLiteral",
+      "offset": 520,
       "length": 39,
       "value": "\"com.inappstory.IASBannersManager.sync\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Download\/IASBannersManager.swift",
       "kind": "Dictionary",
-      "offset": 547,
+      "offset": 618,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Download\/IASBannersManager.swift",
       "kind": "Dictionary",
-      "offset": 763,
+      "offset": 685,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Download\/IASBannersManager.swift",
+      "kind": "Dictionary",
+      "offset": 901,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Download\/IASBannersManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 802,
+      "offset": 940,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Download\/IASBannersManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 1052,
+      "offset": 1190,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Download\/IASBannersManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 5323,
+      "offset": 7538,
       "length": 5,
       "value": "false"
     },
@@ -97336,7 +97410,7 @@
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Elements\/IASBannerCell.swift",
       "kind": "IntegerLiteral",
-      "offset": 12734,
+      "offset": 13018,
       "length": 1,
       "value": "0"
     },
@@ -98554,21 +98628,21 @@
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/IAMReader\/Download\/IAMManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 2454,
+      "offset": 2473,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/IAMReader\/Download\/IAMManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 2476,
+      "offset": 2495,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/IAMReader\/Download\/IAMManager.swift",
       "kind": "FloatLiteral",
-      "offset": 2506,
+      "offset": 2525,
       "length": 3,
       "value": "0.2"
     },
@@ -98612,14 +98686,14 @@
       "kind": "StringLiteral",
       "offset": 607,
       "length": 9,
-      "value": "\"1.29.10\""
+      "value": "\"1.29.11\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/InAppStory.swift",
       "kind": "StringLiteral",
       "offset": 658,
       "length": 6,
-      "value": "\"4378\""
+      "value": "\"4382\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/InAppStory.swift",
@@ -99079,21 +99153,21 @@
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/InAppStory.swift",
       "kind": "BooleanLiteral",
-      "offset": 71453,
+      "offset": 71459,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/InAppStory.swift",
       "kind": "StringLiteral",
-      "offset": 91644,
+      "offset": 91656,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/InAppStory.swift",
       "kind": "StringLiteral",
-      "offset": 93154,
+      "offset": 93166,
       "length": 2,
       "value": "\"\""
     },
@@ -99821,35 +99895,49 @@
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Layouts\/InfiniteCenteredLayout.swift",
       "kind": "IntegerLiteral",
-      "offset": 4573,
+      "offset": 4624,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Layouts\/InfiniteCenteredLayout.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4650,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Layouts\/InfiniteCenteredLayout.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4796,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Layouts\/InfiniteCenteredLayout.swift",
       "kind": "BooleanLiteral",
-      "offset": 11713,
+      "offset": 12824,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Layouts\/InfiniteCenteredLayout.swift",
       "kind": "BooleanLiteral",
-      "offset": 12816,
+      "offset": 13927,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Layouts\/InfiniteCenteredLayout.swift",
       "kind": "BooleanLiteral",
-      "offset": 12941,
+      "offset": 14052,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Layouts\/InfiniteCenteredLayout.swift",
       "kind": "BooleanLiteral",
-      "offset": 14020,
+      "offset": 15131,
       "length": 4,
       "value": "true"
     },
@@ -99884,14 +99972,14 @@
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Elements\/IASBannerContentView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1685,
+      "offset": 1735,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Elements\/IASBannerContentView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1987,
+      "offset": 2037,
       "length": 4,
       "value": "true"
     },
@@ -99905,49 +99993,56 @@
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Elements\/IASBannerContentView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2413,
+      "offset": 2463,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Elements\/IASBannerContentView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2449,
+      "offset": 2499,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Elements\/IASBannerContentView.swift",
       "kind": "BooleanLiteral",
-      "offset": 2491,
+      "offset": 2541,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Elements\/IASBannerContentView.swift",
       "kind": "BooleanLiteral",
-      "offset": 2852,
+      "offset": 2902,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Elements\/IASBannerContentView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3058,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Elements\/IASBannerContentView.swift",
       "kind": "IntegerLiteral",
-      "offset": 4285,
+      "offset": 4521,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Elements\/IASBannerContentView.swift",
       "kind": "Array",
-      "offset": 5128,
+      "offset": 5364,
       "length": 434,
       "value": "[\"storyShowTextInput\", \"storyLoaded\", \"storyRenderReady\", \"storyStarted\", \"updateTimeline\", \"storyShowNext\", \"storyShowPrev\", \"storyClick\", \"storySetLocalData\", \"storyGetLocalData\", \"storySendData\", \"showSingleStory\", \"closeStory\", \"writeToClipboard\", \"storyFreezeUI\", \"storyStatisticEvent\", \"openGame\", \"emptySwipeUp\", \"sendApiRequest\", \"vibrate\", \"haptic\", \"logHandler\", \"infoHandler\", \"debugHandler\", \"warnHandler\", \"errorHandler\"]"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Elements\/IASBannerContentView.swift",
       "kind": "BooleanLiteral",
-      "offset": 5668,
+      "offset": 5904,
       "length": 5,
       "value": "false"
     },
@@ -101144,21 +101239,21 @@
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Model\/GameRequest.swift",
       "kind": "StringLiteral",
-      "offset": 651,
+      "offset": 829,
       "length": 8,
       "value": "\"params\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Model\/GameRequest.swift",
       "kind": "StringLiteral",
-      "offset": 704,
+      "offset": 882,
       "length": 4,
       "value": "\"cb\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Model\/GameRequest.swift",
       "kind": "StringLiteral",
-      "offset": 793,
+      "offset": 971,
       "length": 15,
       "value": "\"profiling_key\""
     },
@@ -101949,42 +102044,49 @@
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Elements\/Collection\/IASBannersCollectionView.swift",
       "kind": "Array",
-      "offset": 2305,
+      "offset": 2342,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Elements\/Collection\/IASBannersCollectionView.swift",
       "kind": "BooleanLiteral",
-      "offset": 2433,
+      "offset": 2470,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Elements\/Collection\/IASBannersCollectionView.swift",
       "kind": "BooleanLiteral",
-      "offset": 2473,
+      "offset": 2510,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Elements\/Collection\/IASBannersCollectionView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3924,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Elements\/Collection\/IASBannersCollectionView.swift",
       "kind": "Dictionary",
-      "offset": 4158,
+      "offset": 4243,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Elements\/Collection\/IASBannersCollectionView.swift",
       "kind": "Array",
-      "offset": 5127,
+      "offset": 5212,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/Elements\/Collection\/IASBannersCollectionView.swift",
       "kind": "Array",
-      "offset": 21428,
+      "offset": 25807,
       "length": 2,
       "value": "[]"
     },
@@ -102579,98 +102681,98 @@
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Service\/NetworkService.swift",
       "kind": "BooleanLiteral",
-      "offset": 7127,
+      "offset": 7348,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Service\/NetworkService.swift",
       "kind": "BooleanLiteral",
-      "offset": 7196,
+      "offset": 7417,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Service\/NetworkService.swift",
       "kind": "StringLiteral",
-      "offset": 8309,
+      "offset": 8530,
       "length": 38,
       "value": "\"LayoutDirectionDidChangeNotification\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Service\/NetworkService.swift",
       "kind": "StringLiteral",
-      "offset": 9332,
+      "offset": 9715,
       "length": 33,
       "value": "\"com.inappstory.network.delegate\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Service\/NetworkService.swift",
       "kind": "IntegerLiteral",
-      "offset": 9510,
+      "offset": 9893,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Service\/NetworkService.swift",
       "kind": "StringLiteral",
-      "offset": 9652,
+      "offset": 10035,
       "length": 30,
       "value": "\"com.inappstory.network.state\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Service\/NetworkService.swift",
       "kind": "StringLiteral",
-      "offset": 9719,
+      "offset": 10102,
       "length": 31,
       "value": "\"https:\/\/api.inappstory.ru\/v2\/\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Service\/NetworkService.swift",
       "kind": "StringLiteral",
-      "offset": 9780,
+      "offset": 10163,
       "length": 36,
       "value": "\"https:\/\/api.test.inappstory.ru\/v2\/\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Service\/NetworkService.swift",
       "kind": "IntegerLiteral",
-      "offset": 9950,
+      "offset": 10333,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Service\/NetworkService.swift",
       "kind": "Array",
-      "offset": 10122,
+      "offset": 10505,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Service\/NetworkService.swift",
       "kind": "BooleanLiteral",
-      "offset": 10165,
+      "offset": 10548,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Service\/NetworkService.swift",
       "kind": "BooleanLiteral",
-      "offset": 32690,
+      "offset": 33073,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Service\/NetworkService.swift",
       "kind": "BooleanLiteral",
-      "offset": 35472,
+      "offset": 35855,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Service\/NetworkService.swift",
       "kind": "BooleanLiteral",
-      "offset": 36388,
+      "offset": 36771,
       "length": 5,
       "value": "false"
     },
@@ -103587,42 +103689,70 @@
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/IASBannersView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1706,
+      "offset": 1167,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/IASBannersView.swift",
+      "kind": "Array",
+      "offset": 1223,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/IASBannersView.swift",
+      "kind": "Array",
+      "offset": 1281,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/IASBannersView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1858,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/IASBannersView.swift",
       "kind": "StringLiteral",
-      "offset": 1833,
+      "offset": 1985,
       "length": 9,
       "value": "\"default\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/IASBannersView.swift",
       "kind": "StringLiteral",
-      "offset": 2840,
+      "offset": 2992,
       "length": 9,
       "value": "\"default\""
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/IASBannersView.swift",
       "kind": "BooleanLiteral",
-      "offset": 10950,
+      "offset": 12506,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/IASBannersView.swift",
       "kind": "BooleanLiteral",
-      "offset": 11156,
+      "offset": 12712,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/IASBannersView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 22031,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Volumes\/workspace\/repository\/InAppStory\/Classes\/Banners\/IASBannersView.swift",
       "kind": "FloatLiteral",
-      "offset": 21119,
+      "offset": 24098,
       "length": 3,
       "value": "1.0"
     },
